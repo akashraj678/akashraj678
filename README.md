@@ -12,7 +12,7 @@
 
 ---
 
-<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api?username=pawankumar68&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=9ca3af&border_radius=12"/>
+<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api?username=akashraj678&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=9ca3af&border_radius=12"/>
 
 ### 👨‍💻 &nbsp;About Me
 
@@ -45,13 +45,13 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=pawankumar68&theme=merko&hide_border=true&background=0D1117&stroke=4ade80&ring=4ade80&fire=22c55e&currStreakLabel=4ade80&sideLabels=9ca3af&dates=9ca3af&border_radius=12" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=akashraj678&theme=merko&hide_border=true&background=0D1117&stroke=4ade80&ring=4ade80&fire=22c55e&currStreakLabel=4ade80&sideLabels=9ca3af&dates=9ca3af&border_radius=12" />
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/-pawankumar68-0d1117?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/pawankumar68)
+[![GitHub](https://img.shields.io/badge/-pawankumar68-0d1117?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/akashraj678)
 &nbsp;
-![Visitors](https://komarev.com/ghpvc/?username=pawankumar68&color=4ade80&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0d1117)
+![Visitors](https://komarev.com/ghpvc/?username=akashraj678&color=4ade80&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0d1117)
 
 <br/>
 
