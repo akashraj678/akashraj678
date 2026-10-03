@@ -16,7 +16,7 @@
 
 ### 👨‍💻 &nbsp;About Me
 
-&nbsp;&nbsp;🎓 &nbsp;BCA 2nd Year — **TMU Moradabad**    
+&nbsp;&nbsp;🎓 &nbsp;BCA 3rd Year — **TMU Moradabad**    
 &nbsp;&nbsp;🏠 &nbsp;Home Lab: **Kali Linux on VirtualBox**    
 &nbsp;&nbsp;🎯 &nbsp;Goal: **First SOC Analyst role**  
 &nbsp;&nbsp;⚡ &nbsp;Mantra: *Detect. Respond. Defend.*  
